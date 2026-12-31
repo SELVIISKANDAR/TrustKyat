@@ -1,2 +1,15 @@
 {"TrustKyat_url":"optelimitcfg.com","TrustKyat_ip":"47.84.81.159"}
-https://trustkyat.com/dataclear
+https://trustkyat.com/dataclear$ git --no-pager status --short && git --no-pager show --stat --oneline --decorate=short be0e4e2ee65dfb04ca3e703cdc4b7b8781e79204 && git --no-pager show --format=fuller --name-status be0e4e2ee65dfb04ca3e703cdc4b7b8781e79204
+be0e4e2 (grafted, HEAD -> crispy-garbanzo, origin/main, main) Update TrustKyat.json
+ TrustKyat.json | 2 ++
+ 1 file changed, 2 insertions(+)
+commit be0e4e2ee65dfb04ca3e703cdc4b7b8781e79204
+Author:     arkharlay342 <arkharlay852@gmail.com>
+AuthorDate: Thu Dec 31 06:30:09 2026 +0630
+Commit:     GitHub <noreply@github.com>
+CommitDate: Thu Dec 31 06:30:09 2026 +0630
+
+    Update TrustKyat.json
+
+A	TrustKyat.json
+<shellId: 0 completed with exit code 0>
